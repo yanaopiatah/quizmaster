@@ -1,0 +1,207 @@
+{
+    "categories": {
+        "Mathematics": [
+            {
+                "id": 1,
+                "question": "What is 7 × 8?",
+                "options": ["54", "56", "58", "64"],
+                "correct": 1,
+                "difficulty": "easy",
+                "points": 10
+            },
+            {
+                "id": 2,
+                "question": "What is the square root of 144?",
+                "options": ["10", "11", "12", "14"],
+                "correct": 2,
+                "difficulty": "easy",
+                "points": 10
+            },
+            {
+                "id": 3,
+                "question": "What is 15% of 200?",
+                "options": ["25", "30", "35", "40"],
+                "correct": 1,
+                "difficulty": "medium",
+                "points": 15
+            },
+            {
+                "id": 4,
+                "question": "Solve: 2x + 5 = 15",
+                "options": ["x = 4", "x = 5", "x = 6", "x = 7"],
+                "correct": 1,
+                "difficulty": "medium",
+                "points": 15
+            },
+            {
+                "id": 5,
+                "question": "What is the derivative of x²?",
+                "options": ["x", "2x", "x²", "2"],
+                "correct": 1,
+                "difficulty": "hard",
+                "points": 20
+            }
+        ],
+        "Computer Science": [
+            {
+                "id": 1,
+                "question": "What does CPU stand for?",
+                "options": [
+                    "Central Processing Unit",
+                    "Computer Personal Unit",
+                    "Central Program Utility",
+                    "Computer Processing Unit"
+                ],
+                "correct": 0,
+                "difficulty": "easy",
+                "points": 10
+            },
+            {
+                "id": 2,
+                "question": "Which data type stores true/false values?",
+                "options": ["int", "string", "boolean", "float"],
+                "correct": 2,
+                "difficulty": "easy",
+                "points": 10
+            },
+            {
+                "id": 3,
+                "question": "What is the time complexity of binary search?",
+                "options": ["O(n)", "O(log n)", "O(n²)", "O(1)"],
+                "correct": 1,
+                "difficulty": "medium",
+                "points": 15
+            },
+            {
+                "id": 4,
+                "question": "In Python, which keyword defines a function?",
+                "options": ["func", "function", "def", "define"],
+                "correct": 2,
+                "difficulty": "easy",
+                "points": 10
+            },
+            {
+                "id": 5,
+                "question": "What does SQL stand for?",
+                "options": [
+                    "Structured Query Language",
+                    "Simple Question Language",
+                    "Standard Query Logic",
+                    "System Query Language"
+                ],
+                "correct": 0,
+                "difficulty": "easy",
+                "points": 10
+            }
+        ],
+        "General Knowledge": [
+            {
+                "id": 1,
+                "question": "What is the capital of France?",
+                "options": ["London", "Berlin", "Paris", "Madrid"],
+                "correct": 2,
+                "difficulty": "easy",
+                "points": 10
+            },
+            {
+                "id": 2,
+                "question": "Which planet is known as the Red Planet?",
+                "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+                "correct": 1,
+                "difficulty": "easy",
+                "points": 10
+            },
+            {
+                "id": 3,
+                "question": "Who painted the Mona Lisa?",
+                "options": ["Van Gogh", "Picasso", "Da Vinci", "Rembrandt"],
+                "correct": 2,
+                "difficulty": "easy",
+                "points": 10
+            },
+            {
+                "id": 4,
+                "question": "What year did World War II end?",
+                "options": ["1943", "1944", "1945", "1946"],
+                "correct": 2,
+                "difficulty": "medium",
+                "points": 15
+            },
+            {
+                "id": 5,
+                "question": "What is the largest ocean on Earth?",
+                "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+                "correct": 3,
+                "difficulty": "easy",
+                "points": 10
+            }
+        ],
+        "6 7 Meme": [
+            {
+                "id": 1,
+                "question": "Who is the '6 7 kid'?",
+                "options": [
+                    "A famous rapper who is 6'7\" tall",
+                    "A TikTok creator known for height-related content",
+                    "An internet persona associated with the '6 7' meme",
+                    "A YouTuber who started the trend"
+                ],
+                "correct": 2,
+                "difficulty": "easy",
+                "points": 10
+            },
+            {
+                "id": 2,
+                "question": "Where do the '6 7' song lyrics originate from?",
+                "options": [
+                    "An original meme song created on TikTok",
+                    "A sample from a mainstream rap track",
+                    "A Soundcloud artist's viral track",
+                    "A viral audio that became memified"
+                ],
+                "correct": 3,
+                "difficulty": "medium",
+                "points": 15
+            },
+            {
+                "id": 3,
+                "question": "What is currently happening with the '6 7 kid' meme?",
+                "options": [
+                    "It has died out completely",
+                    "It's still evolving with new variations and content",
+                    "It's only popular on YouTube",
+                    "It became a mainstream music hit"
+                ],
+                "correct": 1,
+                "difficulty": "medium",
+                "points": 15
+            },
+            {
+                "id": 4,
+                "question": "What is the '6 7' meme as a philosophical concept?",
+                "options": [
+                    "A commentary on society's obsession with height and dating standards",
+                    "An exploration of absurdist humor and internet surrealism",
+                    "A critique of social media validation",
+                    "All of the above"
+                ],
+                "correct": 3,
+                "difficulty": "hard",
+                "points": 20
+            },
+            {
+                "id": 5,
+                "question": "Who killed John Pork in the '6 7' meme lore?",
+                "options": [
+                    "The 6 7 kid",
+                    "An unknown assailant in the meme narrative",
+                    "It's part of the absurdist/creepypasta aspect of the meme",
+                    "This is still a mystery within the community"
+                ],
+                "correct": 2,
+                "difficulty": "hard",
+                "points": 20
+            }
+        ]
+    }
+}

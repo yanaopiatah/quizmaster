@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password_hash": "3bee3941b45035968b1c4e48496e0b58c0917c45c7804b6273803190d5a34bc1",
+      "email": "eldentir@gmail.com",
+      "is_admin": true,
+      "bio": "",
+      "avatar_emoji": "👤",
+      "created_at": "2026-03-24T12:39:04.672551",
+      "last_login": "2026-03-24T12:43:00.999036",
+      "total_score": 0,
+      "games_played": 0,
+      "category_stats": {},
+      "is_active": true
+    }
+  ]
+}
